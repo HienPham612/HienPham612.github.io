@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Phạm Minh Hiển</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(to right, #10b981, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#home" class="text-xl font-bold text-slate-800"><i class="fas fa-terminal text-emerald-500 mr-2"></i>PM Hien</a>
+                <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                    <a href="#home" class="hover:text-emerald-500 transition">Giới thiệu</a>
+                    <a href="#projects" class="hover:text-emerald-500 transition">Dự án</a>
+                    <a href="#reflection" class="hover:text-emerald-500 transition">Tổng kết</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Giới thiệu -->
+    <section id="home" class="pt-32 pb-20 px-4 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+                    Xin chào, tôi là <br> <span class="gradient-text">Phạm Minh Hiển</span>
+                </h1>
+                <p class="text-lg text-slate-400 mb-2"><i class="fas fa-id-card mr-2"></i>Mã sinh viên: 25020571</p>
+                <p class="text-lg text-slate-400 mb-6"><i class="fas fa-university mr-2"></i>Sinh viên năm nhất (K70) - Kỹ thuật Máy tính, UET - ĐHQGHN</p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-8">
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-emerald-500 transition shadow-lg">
+                        <h3 class="font-bold text-emerald-400 mb-3"><i class="fas fa-bullseye mr-2"></i>Mục tiêu học tập</h3>
+                        <ul class="text-sm text-slate-300 space-y-2 list-disc ml-4">
+                            <li><strong>Ngắn hạn:</strong> Vững nền tảng Khoa học máy tính, ứng dụng thành thạo AI vào học tập.</li>
+                            <li><strong>Dài hạn:</strong> Tốt nghiệp Kỹ sư loại Giỏi/Xuất sắc, trở thành kỹ sư giải quyết các bài toán công nghệ thực tiễn.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-400 transition shadow-lg">
+                        <h3 class="font-bold text-blue-400 mb-3"><i class="fas fa-heart mr-2"></i>Sở thích & Đam mê</h3>
+                        <p class="text-sm text-slate-300 mb-2">Nghiên cứu lập trình (C, C++), tìm hiểu lịch sử.</p>
+                        <p class="text-sm text-slate-300">Rèn luyện tư duy logic qua các bộ môn chiến thuật: Cờ vua, Cờ vây.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-64 h-64 md:w-80 md:h-80 relative">
+                <div class="absolute inset-0 bg-gradient-to-tr from-emerald-500 to-blue-500 rounded-full blur-2xl opacity-40 animate-pulse"></div>
+                <!-- Ảnh ma trận xanh lá -->
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=2000&auto=format&fit=crop" alt="Coding Background" class="relative z-10 w-full h-full object-cover rounded-full border-4 border-slate-800 shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section / Dự án -->
+    <section id="projects" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">Các Dự Án Thành Phần</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Minh chứng cho quá trình rèn luyện kỹ năng số và ứng dụng Trí tuệ nhân tạo trong môi trường học thuật.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Bài 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-folder-open"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 1: Thao tác tệp & thư mục</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Xây dựng hệ thống cây thư mục phân cấp logic. Áp dụng quy tắc đặt tên chuẩn mực nhằm tối ưu hóa khả năng tìm kiếm và đồng bộ.</p>
+                    <a href="https://docs.google.com/document/d/1RgWAOhpJsyCg0HPLhU3_7lNt9ZfvgZ6A/edit?usp=sharing&ouid=105799492670245382870&rtpof=true&sd=true" target="_blank" class="text-emerald-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-alt mr-1"></i>Xem báo cáo đính kèm</a>
+                </div>
+
+                <!-- Bài 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-search"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 2: Tìm kiếm học thuật</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Ứng dụng linh hoạt toán tử nâng cao (site:, filetype:, "") để truy xuất tài liệu chuyên sâu về Cấu trúc dữ liệu và Giải thuật.</p>
+                    <a href="https://drive.google.com/file/d/1mXbTb7MNKAaJc8WviyoFSTT0yFNlwNZZ/view?usp=sharing" target="_blank" class="text-blue-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-pdf mr-1"></i>Xem bảng đánh giá nguồn</a>
+                </div>
+
+                <!-- Bài 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-robot"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 3: Viết Prompt hiệu quả</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Thử nghiệm kỹ thuật Prompt Engineering nâng cao (Role-prompting, Chain-of-thought) để so sánh kết quả đầu ra trên mô hình LLM.</p>
+                    <a href="https://drive.google.com/file/d/1-hwu__7qFOzVLfbNCn-nGm4X0DLcEkiV/view?usp=sharing" target="_blank" class="text-purple-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-pdf mr-1"></i>Xem báo cáo thử nghiệm</a>
+                </div>
+
+                <!-- Bài 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-users"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 4: Hợp tác trực tuyến</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Triển khai hệ sinh thái làm việc số (Trello, Docs, Drive) cho dự án nhóm. Minh chứng năng lực phân quyền và quản trị tiến độ.</p>
+                    <a href="https://drive.google.com/file/d/12vUNciLv0uR2BTCawHGfES3iRILlwtCH/view?usp=sharing" target="_blank" class="text-amber-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-pdf mr-1"></i>Xem nhật ký làm việc</a>
+                </div>
+
+                <!-- Bài 5 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-rose-100 text-rose-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-palette"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 5: AI tạo sinh nội dung</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Phối hợp Gemini, Bing Image Creator và Canva để thiết kế bản thuyết trình về AI Vision. Thể hiện vai trò biên tập cốt lõi của con người.</p>
+                    <a href="https://docs.google.com/document/d/1NYfbNZuDSorRqJ9BQYHLcR66xezVxLIN/edit?usp=sharing&ouid=105799492670245382870&rtpof=true&sd=true" target="_blank" class="text-rose-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-alt mr-1"></i>Xem ấn phẩm hoàn thiện</a>
+                </div>
+
+                <!-- Bài 6 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition group flex flex-col">
+                    <div class="w-12 h-12 bg-teal-100 text-teal-600 rounded-lg flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition"><i class="fas fa-balance-scale"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Bài 6: AI có trách nhiệm</h3>
+                    <p class="text-sm text-slate-600 mb-4 flex-grow">Nghiên cứu chính sách liêm chính học thuật và đúc kết thành bộ nguyên tắc cá nhân: Khung COFFEE (Cognitive First, Ownership, Fact-check...).</p>
+                    <a href="https://docs.google.com/document/d/1tyS3AXGBLSdiqlib68-SetbvJGGqXPpl/edit?usp=sharing&ouid=105799492670245382870&rtpof=true&sd=true" target="_blank" class="text-teal-600 font-medium text-sm hover:underline mt-auto"><i class="fas fa-file-alt mr-1"></i>Xem Khung COFFEE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflection Section / Tổng kết -->
+    <section id="reflection" class="py-20 px-4 bg-slate-900 text-slate-300">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-10 text-center"><i class="fas fa-lightbulb text-amber-400 mr-3"></i>Trải nghiệm & Tổng kết</h2>
+            
+            <div class="space-y-8">
+                <div class="bg-slate-800 p-8 rounded-2xl border-l-4 border-emerald-500 shadow-lg">
+                    <h3 class="text-xl font-bold text-white mb-3">Từ người dùng thụ động đến làm chủ không gian số</h3>
+                    <p class="leading-relaxed">Quá trình thực hiện dự án Portfolio này là một hành trình nhìn lại đầy giá trị. Ban đầu, tôi chỉ xem các công cụ như Word, Drive hay AI đơn thuần là những phần mềm hỗ trợ rải rác. Tuy nhiên, khi hệ thống hóa chúng, tôi nhận ra công nghệ số là một hệ sinh thái gắn kết. Tôi đã học được cách "quản trị" và "tối ưu hóa" luồng công việc (workflow) của chính mình.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-lg">
+                        <h3 class="text-lg font-bold text-white mb-3 text-emerald-400"><i class="fas fa-star mr-2"></i>Điểm tâm đắc nhất</h3>
+                        <p class="text-sm leading-relaxed">Đó là trải nghiệm ở Bài 5, khi kết hợp sức mạnh của 3 mô hình AI để thiết kế thuyết trình chuyên sâu về AI Vision. Việc tự tay viết prompt điều hướng AI tạo ra đúng bức ảnh theo ý muốn mang lại cảm giác làm chủ công nghệ thực sự.</p>
+                    </div>
+                    
+                    <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-lg">
+                        <h3 class="text-lg font-bold text-white mb-3 text-rose-400"><i class="fas fa-fire mr-2"></i>Thách thức vượt qua</h3>
+                        <p class="text-sm leading-relaxed">Vượt qua hiện tượng "ảo giác" (hallucination) của LLM. Khắc phục điều này, tôi đã rèn luyện được thói quen kiểm chứng chéo (Fact-check) và luôn giữ vững tư duy hoài nghi khoa học trước mọi luồng thông tin.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-lg">
+                    <h3 class="text-xl font-bold text-white mb-4"><i class="fas fa-rocket text-blue-400 mr-2"></i>Ứng dụng vào Tương lai</h3>
+                    <p class="leading-relaxed">Là một Kỹ sư Kỹ thuật Máy tính tương lai, kỹ năng <strong>Prompt Engineering</strong> sẽ giúp tôi tối ưu hóa quá trình viết mã (coding) và gỡ lỗi (debugging). Đồng thời, tư duy quản lý tài liệu và liêm chính học thuật (Khung COFFEE) sẽ là kim chỉ nam để tôi tham gia vào các dự án phần mềm chuyên nghiệp sau này.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-8 text-center text-slate-500 text-sm border-t border-slate-800">
+        <p>&copy; 2026 Phạm Minh Hiển - Portfolio Kỹ thuật số. <br>Đại học Công nghệ - ĐHQGHN.</p>
+    </footer>
+
+</body>
+</html>
